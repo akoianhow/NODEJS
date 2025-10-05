@@ -1,0 +1,27 @@
+1. Create package.json (initialize backend projects)
+   $npm init -y
+
+2. Create server.js file
+
+3. Add Express to the project
+
+$npm install express
+
+4. In server.js
+
+const express = require('express');
+const app = express();
+app.listen();
+
+5. Run
+
+$ node server.js
+
+6. In package.json, configure
+
+"scripts": {
+"dev": "nodemon server.js",
+
+    *but install do also: npm install --save-dev nodemon
+
+REST_Cient extension for VSCODE to test nodejs server

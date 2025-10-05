@@ -1,0 +1,19 @@
+### TEST GET 
+
+GET http://localhost:8888
+
+### test
+GET http://localhost:8888/api/data
+
+
+### data endpoint for adding use
+POST http://localhost:8888/api/data
+Content-Type: application/json
+
+{
+    "name":"xan",
+    "age":"4"
+}
+
+### DELETE ENDPOING
+DELETE http://localhost:8888/api/endpoint
